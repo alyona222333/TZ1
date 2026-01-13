@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ТЗ — AI-Генератор Лідів з Соцмереж та Бізнес-Платформ</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin:0; padding:0; background:#f8f9fa; color:#1f2937; }
+        .container { max-width:1100px; margin:20px auto; padding:20px; background:white; border-radius:12px; box-shadow:0 4px 20px rgba(0,0,0,0.08); }
+        header { background:#111827; color:white; padding:32px; text-align:center; border-radius:12px 12px 0 0; }
+        h1, h2, h3 { color:#111827; }
+        section { margin:32px 0; padding:24px; border-left:6px solid #9f1239; background:#fff; border-radius:8px; }
+        ul { padding-left:32px; }
+        .warning { color:#ef4444; font-weight:bold; }
+        table { width:100%; border-collapse:collapse; margin:24px 0; }
+        th, td { border:1px solid #e5e7eb; padding:14px; text-align:left; }
+        th { background:#f3f4f6; }
+        .deadline { font-size:1.2em; color:#ef4444; font-weight:bold; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Технічне Завдання — AI-Генератор Лідів з Соцмереж та Бізнес-Платформ </h1>
+    <p>Термін: <span class="deadline">5 днів</span><br>
+    Для junior-розробника | Дата: 13 січня 2026</p>
+</header>
+
+<div class="container">
+
+<section id="overview">
+    <h2>Загальний опис</h2>
+    <p>Інструмент, який шукає потенційних клієнтів у LinkedIn, а також на інших платформах: соцмережах (X), бізнес-сервісах (Webra, Alibaba), профільних групах і спільнотах, тендерних майданчиках (Prozorro, SmartTender), українських (DoZorro/Do_with_UA) та глобальних (Thomasnet, Amazon Business, Europages, IndustryStock, Faire) за ключовими словами (наприклад, "потрібен бізнес-план", "SEO послуги", "IT розробка"). Генерує список лідів з контактами для менеджерів.</p>
+    <p class="warning">Використовувати API,
+</section>
+
+<section id="design-guidelines">
+    <h2>Дизайн-вимоги (виконати точно)</h2>
+    <ul>
+        <li>Основний колір (заголовки, бордери, акценти): глибокий чорний / темно-сірий #111827 або #0f172a</li>
+        <li>CTA-кнопки (головні, "Шукати", "Експорт"): бордо #9f1239 або #b91c1c (hover: darken на 10% або додати орандж-відблиск)</li>
+        <li>Додаткові акценти (іконки, прогрес, посилання): теплий орандж #f97316 або #ea580c</li>
+        <li>Фон сторінки: чистий білий #ffffff або дуже світлий #fafafa</li>
+        <li>Текст: темно-сірий #1f2937, акцентний текст — #9f1239 (бордо)</li>
+        <li>Шрифт: Inter (Google Fonts), Roboto або System sans-serif — великий heading (36–48px), body 16–18px</li>
+        <li>Елементи: rounded corners 8–16px, subtle shadows (0 4px 12px rgba(0,0,0,0.08–0.12)), hover-scale 1.05 на кнопках</li>
+        <li>Анімації: fade-in результату (opacity 0→1 за 0.6–0.8s), легкий pulse або scale на CTA-кнопках</li>
+        <li>Іконки: Heroicons або Font Awesome (бордо або орандж колір)</li>
+        <li>Мобільна адаптивність — пріоритет: на телефоні все має бути зручно та красиво за 30–40 секунд</li>
+        <li>Стиль загалом: мінімалізм + люкс (чорний + бордо + орандж = дуже стильно, дорого та сучасно)</li>
+    </ul>
+</section>
+
+<section id="languages">
+    <h2>Мови</h2>
+    <ul>
+        <li>Українська — основна</li>
+        <li>Англійська</li>
+        <li>Російська</li>
+    </ul>
+    <p>Перемикач у хедері (прапорці або dropdown). Переклади — JSON-файли.</p>
+</section>
+
+<section id="scope">
+    <h2>Обсяг на 5 днів</h2>
+
+    <table>
+        <thead>
+            <tr><th>Пріоритет</th><th>Що робити</th><th>Деталі</th><th>Термін</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>1</td><td>Форма пошуку</td><td>Ввід ключових слів, регіону, вибір платформ (LinkedIn, Webra, Alibaba, Prozorro, SmartTender, Do_with_UA, Thomasnet, Amazon Business, Europages, IndustryStock, Faire)</td><td>Дні 1–2</td></tr>
+            <tr><td>2</td><td>Інтеграція API</td><td>Пошук лідів через LinkedIn API, + ендпоінти для інших платформ (групи, спільноти, тендери — використовувати пошукові API або скрейпінг, якщо дозволено)</td><td>Дні 2–3</td></tr>
+            <tr><td>3</td><td>Список лідів</td><td>Вивід з контактами, фільтр по платформі (LinkedIn на першому місці), експорт в CSV</td><td>Дні 3–4</td></tr>
+            <tr><td>4</td><td>Фільтри + мови</td><td>Фільтр за релевантністю/платформою, адаптивність, перемикач мов</td><td>Дні 4–5</td></tr>
+        </tbody>
+    </table>
+
+    <p class="warning">Почати з LinkedIn, додати інші платформи грамотно (Prozorro/SmartTender для тендерів, Alibaba/Thomasnet для глобальних B2B, Webra/Do_with_UA для українських...). Якщо API складне — спростити до 3 днів, почати з LinkedIn + X.</p>
+</section>
+
+<section id="tech">
+    <h2>Стек (вибір твій)</h2>
+    <ul>
+        <li>Frontend: React / Vue / Vanilla + Tailwind CSS</li>
+        <li>Backend: Node/Express або Firebase для інтеграцій</li>
+        <li>API: LinkedIn API (основний), X API + JS, пошукові API для Prozorro, SmartTender, Alibaba тощо</li>
+    </ul>
+</section>
+
+<section id="deliverables">
+    <h2>Що здаємо</h2>
+    <ul>
+        <li>Посилання на готовий інструмент</li>
+        <li>Git-репо з доступом</li>
+        <li>README: запуск + як додавати платформи/ключові слова</li>
+    </ul>
+</section>
+
+</div>
+
+</body>
+</html>
